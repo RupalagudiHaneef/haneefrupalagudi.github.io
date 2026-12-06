@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Haneef Rupalagudi — Python Developer</title>
+<title>Haneef Rupalagudi — Python Full Stack &amp; AI Developer</title>
+<meta name="description" content="Haneef Rupalagudi — Python full-stack developer, applied AI and machine learning, deployed Django applications and IEEE research."/>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
 <style>
   :root {
@@ -137,6 +138,30 @@
     .research-card { flex-direction: column; }
     .hero-scroll { display: none; }
   }
+
+  .section-intro { color: #a6a6ad; line-height: 1.7; max-width: 680px; }
+  .project-links { display:flex; gap: .75rem; flex-wrap:wrap; margin-top:1.5rem; }
+  .project-links .btn { font-size:.82rem; padding:.65rem 1.2rem; }
+  .project-info .project-note { margin: 1rem 0 0; font-size:.8rem; color:#aaa; }
+  .project-info p, .exp-points li, .hero-desc, .research-info p, .contact-inner p { color:#b0b0b8; font-weight:400; }
+  .tag, .nav-links a, .exp-date { color:#aaaab3; }
+  a:focus-visible { outline: 2px solid var(--sky); outline-offset: 5px; }
+  section[id] { scroll-margin-top: 88px; }
+  @media (max-width:768px) {
+    nav { flex-wrap: wrap; gap:.75rem; }
+    .nav-links { display:flex; gap:1rem; overflow-x:auto; max-width:100%; }
+    .nav-links a { font-size:.7rem; white-space:nowrap; }
+    .hero { padding-top:9rem; }
+    .skills-grid { grid-template-columns: minmax(0,1fr); }
+    .project-info, .exp-card, .research-card { padding:1.5rem; }
+    .project-visual { padding:2rem; }
+    .hero h1 { letter-spacing:-1.5px; }
+    .project-stat { flex-wrap:wrap; }
+    section[id] { scroll-margin-top:110px; }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    *, *::before, *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; }
+  }
 </style>
 </head>
 <body>
@@ -148,7 +173,7 @@
   <div class="nav-logo">HR.</div>
   <ul class="nav-links">
     <li><a href="#skills">Skills</a></li>
-    <li><a href="#project">Project</a></li>
+    <li><a href="#project">Projects</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#research">Research</a></li>
     <li><a href="#contact">Contact</a></li>
@@ -161,14 +186,15 @@
   <div class="blob blob2"></div>
   <div class="blob blob3"></div>
   <div class="hero-content">
-    <div class="hero-tag">Available for work · Bengaluru, India</div>
+    <div class="hero-tag">Python Full Stack &amp; AI Developer</div>
     <h1>
       <span class="line1">Haneef</span>
       <span class="line2">Rupalagudi</span>
     </h1>
-    <p class="hero-desc">Python Developer & ML Enthusiast. I build intelligent systems and turn complex data into meaningful outcomes. IEEE published researcher.</p>
+    <p class="hero-desc">Python Full Stack &amp; AI Developer at Easy Doozy. I build web applications, work with cloud databases and explore practical AI solutions. IEEE-published research in ensemble machine learning.</p>
     <div class="hero-cta">
       <a href="#project" class="btn btn-primary">View My Work ↓</a>
+      <a href="https://github.com/RupalagudiHaneef" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub ↗</a>
       <a href="#contact" class="btn btn-outline">Get In Touch</a>
     </div>
   </div>
@@ -182,397 +208,94 @@
   <div class="section-label"><span>What I work with</span></div>
   <h2 class="section-title">Technical Skills</h2>
   <div class="skills-grid">
-    <div class="skill-card">
-      <div class="skill-icon">🐍</div>
-      <h3>Programming</h3>
-      <div class="skill-tags">
-        <span class="tag">Python</span>
-        <span class="tag">Core Python</span>
-        <span class="tag">Advanced Python</span>
-        <span class="tag">OOP</span>
-        <span class="tag">Decorators</span>
-        <span class="tag">File Handling</span>
-        <span class="tag">Exception Handling</span>
-      </div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-icon">🤖</div>
-      <h3>Machine Learning</h3>
-      <div class="skill-tags">
-        <span class="tag">Scikit-learn</span>
-        <span class="tag">XGBoost</span>
-        <span class="tag">Random Forest</span>
-        <span class="tag">SVC</span>
-        <span class="tag">Stacking Classifier</span>
-        <span class="tag">Voting Classifier</span>
-        <span class="tag">Hyperparameter Tuning</span>
-      </div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-icon">📊</div>
-      <h3>Data Analysis</h3>
-      <div class="skill-tags">
-        <span class="tag">Pandas</span>
-        <span class="tag">NumPy</span>
-        <span class="tag">EDA</span>
-        <span class="tag">Data Cleaning</span>
-        <span class="tag">Feature Engineering</span>
-        <span class="tag">Statistical Analysis</span>
-      </div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-icon">📈</div>
-      <h3>Data Visualization</h3>
-      <div class="skill-tags">
-        <span class="tag">Matplotlib</span>
-        <span class="tag">Seaborn</span>
-      </div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-icon">🚀</div>
-      <h3>Deployment</h3>
-      <div class="skill-tags">
-        <span class="tag">Streamlit</span>
-        <span class="tag">Streamlit Cloud</span>
-        <span class="tag">GitHub Pages</span>
-      </div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-icon">🗄️</div>
-      <h3>Database</h3>
-      <div class="skill-tags">
-        <span class="tag">SQL</span>
-        <span class="tag">Queries</span>
-        <span class="tag">CRUD Operations</span>
-        <span class="tag">Data Management</span>
-      </div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-icon">🔧</div>
-      <h3>Version Control & Tools</h3>
-      <div class="skill-tags">
-        <span class="tag">Git</span>
-        <span class="tag">GitHub</span>
-        <span class="tag">Google Colab</span>
-        <span class="tag">VS Code</span>
-      </div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-icon">🧠</div>
-      <h3>Generative AI</h3>
-      <div class="skill-tags">
-        <span class="tag">Prompt Engineering</span>
-        <span class="tag">Zero-shot Prompting</span>
-        <span class="tag">Few-shot Prompting</span>
-        <span class="tag">Chain-of-thought</span>
-        <span class="tag">LLM Integration</span>
-        <span class="tag">Transformer Architecture</span>
-      </div>
-    </div>
+  <div class="skill-card"><div class="skill-icon" aria-hidden="true">🐍</div><h3>Python & Backend</h3><div class="skill-tags"><span class="tag">Python</span>
+<span class="tag">Django</span>
+<span class="tag">OOP</span>
+<span class="tag">SQL</span>
+<span class="tag">Form Handling</span>
+<span class="tag">Authentication</span>
+<span class="tag">REST API Fundamentals</span></div></div>
+<div class="skill-card"><div class="skill-icon" aria-hidden="true">🌐</div><h3>Web Development</h3><div class="skill-tags"><span class="tag">HTML</span>
+<span class="tag">CSS</span>
+<span class="tag">Bootstrap</span>
+<span class="tag">JavaScript Fundamentals</span>
+<span class="tag">Full Stack Development</span></div></div>
+<div class="skill-card"><div class="skill-icon" aria-hidden="true">🗄️</div><h3>Database</h3><div class="skill-tags"><span class="tag">PostgreSQL</span>
+<span class="tag">SQLite</span>
+<span class="tag">Neon</span>
+<span class="tag">Relational Database Design</span>
+<span class="tag">CRUD</span>
+<span class="tag">Django ORM</span></div></div>
+<div class="skill-card"><div class="skill-icon" aria-hidden="true">🚀</div><h3>Cloud & Deployment</h3><div class="skill-tags"><span class="tag">Render</span>
+<span class="tag">Gunicorn</span>
+<span class="tag">WhiteNoise</span>
+<span class="tag">GitHub Pages</span>
+<span class="tag">Streamlit Cloud</span>
+<span class="tag">Environment Variables</span></div></div>
+<div class="skill-card"><div class="skill-icon" aria-hidden="true">🤖</div><h3>Machine Learning</h3><div class="skill-tags"><span class="tag">Scikit-learn</span>
+<span class="tag">XGBoost</span>
+<span class="tag">Random Forest</span>
+<span class="tag">SVC</span>
+<span class="tag">Ensemble Learning</span>
+<span class="tag">Model Evaluation</span></div></div>
+<div class="skill-card"><div class="skill-icon" aria-hidden="true">📊</div><h3>Data Analysis</h3><div class="skill-tags"><span class="tag">Pandas</span>
+<span class="tag">NumPy</span>
+<span class="tag">Matplotlib</span>
+<span class="tag">Seaborn</span>
+<span class="tag">EDA</span>
+<span class="tag">Data Preprocessing</span></div></div>
+<div class="skill-card"><div class="skill-icon" aria-hidden="true">🧠</div><h3>Generative AI</h3><div class="skill-tags"><span class="tag">LLM Evaluation</span>
+<span class="tag">Prompt Engineering</span>
+<span class="tag">LLM API Integration</span>
+<span class="tag">Generative AI</span></div></div>
+<div class="skill-card"><div class="skill-icon" aria-hidden="true">🔧</div><h3>Developer Tools</h3><div class="skill-tags"><span class="tag">Git</span>
+<span class="tag">GitHub</span>
+<span class="tag">VS Code</span>
+<span class="tag">PyCharm</span>
+<span class="tag">Jupyter</span>
+<span class="tag">Google Colab</span></div></div>
   </div>
 </section>
 
 <section id="project">
-  <div class="section-label"><span>Featured Work</span></div>
-  <h2 class="section-title">Projects</h2>
-
-  <!-- Project 1 - Sleep Disorder -->
-  <div class="project-card">
-    <div class="project-visual">
-      <div class="project-icon-big">😴</div>
-    </div>
-    <div class="project-info">
-      <span class="project-badge">ML · Healthcare · IEEE Published</span>
-      <h3>Sleep Disorder Classification using Ensemble ML</h3>
-      <p>Built an ensemble ML system using the Sleep Health & Lifestyle Dataset to automate sleep disorder classification — making early diagnosis faster and accessible without costly lab tests.</p>
-      <p style="font-size:0.85rem; color:#aaa; margin-bottom:1rem;">Data preprocessed using encoding and feature engineering, then trained using Stacking and Voting Classifiers. Both models achieved 92% accuracy validated through cross-validation.</p>
-      <div class="project-stat">
-        <span class="num">92%</span>
-        <span class="label">Accuracy (Stacking & Voting Classifiers)</span>
-      </div>
-      <div class="tech-stack">
-        <span class="tech-tag purple">Random Forest</span>
-        <span class="tech-tag blue">SVC</span>
-        <span class="tech-tag green">XGBoost</span>
-        <span class="tech-tag purple">Stacking Classifier</span>
-        <span class="tech-tag blue">Voting Classifier</span>
-        <span class="tech-tag green">Feature Engineering</span>
-        <span class="tech-tag purple">Cross Validation</span>
-        <span class="tech-tag blue">Python</span>
-      </div>
-      <div style="display:flex; gap:1rem; margin-top:1.5rem; flex-wrap:wrap;">
-        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeJWZhrDBlww_avlLnu0JF9wReOlz3jjWx02Jk0Z-l89-pzOQ/viewform?usp=dialog" target="_blank" class="btn btn-outline" style="font-size:0.8rem; padding:0.6rem 1.4rem;">▶ View Project</a>
-        <a href="https://ieeexplore.ieee.org/document/10864175" target="_blank" class="btn btn-primary" style="font-size:0.8rem; padding:0.6rem 1.4rem;">IEEE Paper →</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Sleep Disorder Project Details -->
-  <div style="margin-top:2rem; background:var(--card); border:1px solid rgba(255,255,255,0.06); border-radius:24px; padding:2.5rem;">
-    <h3 style="font-family:'Syne',sans-serif; font-size:1.3rem; font-weight:800; letter-spacing:-0.5px; margin-bottom:0.5rem;">🔍 How Sleep Disorder Detection Works</h3>
-    <p style="color:var(--muted); font-size:0.85rem; margin-bottom:2rem;">A complete breakdown — from raw data to final prediction.</p>
-
-    <div style="background:rgba(255,92,92,0.06); border:1px solid rgba(255,92,92,0.2); border-radius:16px; padding:1.5rem; margin-bottom:1.5rem;">
-      <div style="font-weight:700; font-size:1rem; color:#ff8080; margin-bottom:0.5rem;">🎯 Problem</div>
-      <div style="color:#ccc; font-size:0.9rem; line-height:1.7;">Sleep disorders like <b style="color:#f0f0f0;">Insomnia</b> and <b style="color:#f0f0f0;">Sleep Apnea</b> are often underdiagnosed because lab tests are costly and time-consuming. This project automates the diagnosis using machine learning — making it faster and accessible to everyone.</div>
-    </div>
-
-    <div style="background:rgba(79,209,255,0.06); border:1px solid rgba(79,209,255,0.2); border-radius:16px; padding:1.5rem; margin-bottom:1.5rem;">
-      <div style="font-weight:700; font-size:1rem; color:#4fd1ff; margin-bottom:0.8rem;">📦 Dataset — Sleep Health & Lifestyle</div>
-      <div style="color:#ccc; font-size:0.85rem; margin-bottom:0.8rem;">The model uses these real-world health inputs:</div>
-      <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
-        <span style="background:rgba(79,209,255,0.1); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:100px;">Age</span>
-        <span style="background:rgba(79,209,255,0.1); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:100px;">Gender</span>
-        <span style="background:rgba(79,209,255,0.1); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:100px;">Occupation</span>
-        <span style="background:rgba(79,209,255,0.1); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:100px;">Sleep Duration</span>
-        <span style="background:rgba(79,209,255,0.1); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:100px;">Sleep Quality</span>
-        <span style="background:rgba(79,209,255,0.1); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:100px;">Physical Activity</span>
-        <span style="background:rgba(79,209,255,0.1); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:100px;">Stress Level</span>
-        <span style="background:rgba(79,209,255,0.1); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:100px;">BMI</span>
-        <span style="background:rgba(79,209,255,0.1); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:100px;">Blood Pressure</span>
-        <span style="background:rgba(79,209,255,0.1); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:100px;">Heart Rate</span>
-        <span style="background:rgba(79,209,255,0.1); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:100px;">Daily Steps</span>
-      </div>
-    </div>
-
-    <div style="display:flex; flex-direction:column; gap:1rem; margin-bottom:1.5rem;">
-      <div style="display:flex; gap:1rem; align-items:flex-start; padding:1.2rem; background:rgba(255,255,255,0.03); border-radius:14px;">
-        <div style="min-width:32px; height:32px; background:rgba(200,241,53,0.15); border:1px solid rgba(200,241,53,0.3); border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:'Syne',sans-serif; font-weight:800; font-size:0.75rem; color:#c8f135;">1</div>
-        <div>
-          <div style="font-weight:600; font-size:0.95rem; margin-bottom:0.4rem;">Data Cleaning & Preprocessing</div>
-          <div style="color:var(--muted); font-size:0.85rem; line-height:1.7;">Text values like <b style="color:#f0f0f0;">"Male"</b> or <b style="color:#f0f0f0;">"Engineer"</b> are converted to numbers using <b style="color:#f0f0f0;">Label Encoding</b>. Blood Pressure like <b style="color:#f0f0f0;">"120/80"</b> is split into Systolic and Diastolic columns. Missing values are handled and data is standardized.</div>
-        </div>
-      </div>
-      <div style="display:flex; gap:1rem; align-items:flex-start; padding:1.2rem; background:rgba(255,255,255,0.03); border-radius:14px;">
-        <div style="min-width:32px; height:32px; background:rgba(79,209,255,0.15); border:1px solid rgba(79,209,255,0.3); border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:'Syne',sans-serif; font-weight:800; font-size:0.75rem; color:#4fd1ff;">2</div>
-        <div>
-          <div style="font-weight:600; font-size:0.95rem; margin-bottom:0.4rem;">Feature Scaling</div>
-          <div style="color:var(--muted); font-size:0.85rem; line-height:1.7;"><b style="color:#f0f0f0;">StandardScaler</b> normalizes all features to the same range so no single feature dominates the model due to its magnitude.</div>
-        </div>
-      </div>
-      <div style="display:flex; gap:1rem; align-items:flex-start; padding:1.2rem; background:rgba(255,255,255,0.03); border-radius:14px;">
-        <div style="min-width:32px; height:32px; background:rgba(162,89,255,0.15); border:1px solid rgba(162,89,255,0.3); border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:'Syne',sans-serif; font-weight:800; font-size:0.75rem; color:#a259ff;">3</div>
-        <div>
-          <div style="font-weight:600; font-size:0.95rem; margin-bottom:0.4rem;">Three ML Models</div>
-          <div style="color:var(--muted); font-size:0.85rem; line-height:1.7;">
-            <b style="color:#f0f0f0;">Random Forest</b> — builds 100 decision trees and takes a majority vote.<br><br>
-            <b style="color:#f0f0f0;">SVC</b> — draws the best boundary line to separate the classes.<br><br>
-            <b style="color:#f0f0f0;">XGBoost</b> — learns from mistakes iteratively to get stronger each round.
-          </div>
-        </div>
-      </div>
-      <div style="display:flex; gap:1rem; align-items:flex-start; padding:1.2rem; background:rgba(255,255,255,0.03); border-radius:14px;">
-        <div style="min-width:32px; height:32px; background:rgba(255,92,92,0.15); border:1px solid rgba(255,92,92,0.3); border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:'Syne',sans-serif; font-weight:800; font-size:0.75rem; color:#ff5c5c;">4</div>
-        <div>
-          <div style="font-weight:600; font-size:0.95rem; margin-bottom:0.4rem;">Ensemble Methods</div>
-          <div style="color:var(--muted); font-size:0.85rem; line-height:1.7;">
-            <b style="color:#f0f0f0;">Voting Classifier</b> — all 3 models vote and the class with highest combined probability wins.<br><br>
-            <b style="color:#f0f0f0;">Stacking Classifier</b> — a meta-model learns from all 3 models predictions to make the final call.
-          </div>
-        </div>
-      </div>
-      <div style="display:flex; gap:1rem; align-items:flex-start; padding:1.2rem; background:rgba(255,255,255,0.03); border-radius:14px;">
-        <div style="min-width:32px; height:32px; background:rgba(200,241,53,0.15); border:1px solid rgba(200,241,53,0.3); border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:'Syne',sans-serif; font-weight:800; font-size:0.75rem; color:#c8f135;">5</div>
-        <div>
-          <div style="font-weight:600; font-size:0.95rem; margin-bottom:0.4rem;">Final Output</div>
-          <div style="color:var(--muted); font-size:0.85rem; line-height:1.7; margin-bottom:0.8rem;">The model predicts one of three labels:</div>
-          <div style="display:flex; gap:0.7rem; flex-wrap:wrap;">
-            <span style="background:rgba(200,241,53,0.1); border:1px solid rgba(200,241,53,0.3); color:#c8f135; font-size:0.8rem; font-weight:600; padding:0.4rem 1rem; border-radius:100px;">✅ None</span>
-            <span style="background:rgba(255,92,92,0.1); border:1px solid rgba(255,92,92,0.3); color:#ff8080; font-size:0.8rem; font-weight:600; padding:0.4rem 1rem; border-radius:100px;">😴 Insomnia</span>
-            <span style="background:rgba(79,209,255,0.1); border:1px solid rgba(79,209,255,0.3); color:#4fd1ff; font-size:0.8rem; font-weight:600; padding:0.4rem 1rem; border-radius:100px;">😮 Sleep Apnea</span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div style="background:rgba(200,241,53,0.06); border:1px solid rgba(200,241,53,0.2); border-radius:16px; padding:1.5rem; margin-bottom:1.5rem;">
-      <div style="font-weight:700; font-size:1rem; color:#c8f135; margin-bottom:0.8rem;">🛠️ Tools & Technologies Used</div>
-      <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
-        <span style="background:rgba(200,241,53,0.1); border:1px solid rgba(200,241,53,0.2); color:#c8f135; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">Python</span>
-        <span style="background:rgba(162,89,255,0.15); border:1px solid rgba(162,89,255,0.2); color:#c4a0ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">Pandas</span>
-        <span style="background:rgba(162,89,255,0.15); border:1px solid rgba(162,89,255,0.2); color:#c4a0ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">NumPy</span>
-        <span style="background:rgba(79,209,255,0.15); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">Scikit-learn</span>
-        <span style="background:rgba(79,209,255,0.15); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">XGBoost</span>
-        <span style="background:rgba(200,241,53,0.1); border:1px solid rgba(200,241,53,0.2); color:#c8f135; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">Random Forest</span>
-        <span style="background:rgba(162,89,255,0.15); border:1px solid rgba(162,89,255,0.2); color:#c4a0ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">SVC</span>
-        <span style="background:rgba(79,209,255,0.15); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">Stacking Classifier</span>
-        <span style="background:rgba(200,241,53,0.1); border:1px solid rgba(200,241,53,0.2); color:#c8f135; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">Voting Classifier</span>
-        <span style="background:rgba(162,89,255,0.15); border:1px solid rgba(162,89,255,0.2); color:#c4a0ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">Matplotlib</span>
-        <span style="background:rgba(79,209,255,0.15); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">Seaborn</span>
-        <span style="background:rgba(200,241,53,0.1); border:1px solid rgba(200,241,53,0.2); color:#c8f135; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">Google Colab</span>
-        <span style="background:rgba(162,89,255,0.15); border:1px solid rgba(162,89,255,0.2); color:#c4a0ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">Label Encoding</span>
-        <span style="background:rgba(79,209,255,0.15); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">StandardScaler</span>
-        <span style="background:rgba(200,241,53,0.1); border:1px solid rgba(200,241,53,0.2); color:#c8f135; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">5-Fold Cross Validation</span>
-      </div>
-    </div>
-
-    <div style="background:rgba(162,89,255,0.06); border:1px solid rgba(162,89,255,0.2); border-radius:16px; padding:1.5rem; display:flex; align-items:center; gap:2rem; flex-wrap:wrap;">
-      <div>
-        <div style="font-family:'Syne',sans-serif; font-size:3rem; font-weight:800; background:linear-gradient(90deg,#a259ff,#4fd1ff); -webkit-background-clip:text; -webkit-text-fill-color:transparent; line-height:1;">92%</div>
-        <div style="color:var(--muted); font-size:0.8rem; margin-top:0.2rem;">Final Accuracy</div>
-      </div>
-      <div style="color:#ccc; font-size:0.875rem; line-height:1.7; max-width:480px;">Both Voting and Stacking Classifiers achieved <b style="color:#f0f0f0;">92% accuracy</b> — validated using <b style="color:#f0f0f0;">5-Fold Cross Validation</b> to ensure reliable and consistent results.</div>
-    </div>
-  </div>
-
-  <!-- Project 2 - Student Dropout -->
-  <div class="project-card" style="margin-top: 2rem;">
-    <div class="project-visual">
-      <div class="project-icon-big">🎓</div>
-    </div>
-    <div class="project-info">
-      <span class="project-badge">ML · Education · Live App</span>
-      <h3>Student Dropout Risk Predictor</h3>
-      <p>Built an end-to-end ML web application predicting whether a student will Drop Out, Stay Enrolled, or Graduate — enabling counselors to intervene early and reduce dropout rates.</p>
-      <p style="font-size:0.85rem; color:#aaa; margin-bottom:1rem;">Trained XGBoost on 4424 students across 35 features using EDA, Data Cleaning, and Feature Engineering. Deployed live on Streamlit Cloud with student ID input, academic standing indicators, and counselor recommendations.</p>
-      <div class="project-stat">
-        <span class="num">77.4%</span>
-        <span class="label">Accuracy (XGBoost Classifier)</span>
-      </div>
-      <div class="tech-stack">
-        <span class="tech-tag green">Python</span>
-        <span class="tech-tag blue">XGBoost</span>
-        <span class="tech-tag purple">Pandas</span>
-        <span class="tech-tag green">Scikit-learn</span>
-        <span class="tech-tag blue">Streamlit</span>
-        <span class="tech-tag purple">EDA</span>
-        <span class="tech-tag green">Feature Engineering</span>
-        <span class="tech-tag blue">Data Cleaning</span>
-      </div>
-      <div style="display:flex; gap:1rem; margin-top:1.5rem; flex-wrap:wrap;">
-        <a href="https://github.com/RupalagudiHaneef/student-dropout-predictor" target="_blank" class="btn btn-outline" style="font-size:0.8rem; padding:0.6rem 1.4rem;">GitHub →</a>
-        <a href="https://student-dropout-predictor-zrxsfxmbifcja6thbbf5dg.streamlit.app" target="_blank" class="btn btn-primary" style="font-size:0.8rem; padding:0.6rem 1.4rem;">Live App →</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Student Dropout Project Details -->
-  <div style="margin-top:2rem; background:var(--card); border:1px solid rgba(255,255,255,0.06); border-radius:24px; padding:2.5rem;">
-    <h3 style="font-family:'Syne',sans-serif; font-size:1.3rem; font-weight:800; letter-spacing:-0.5px; margin-bottom:0.5rem;">🔍 How Student Dropout Risk Predictor Works</h3>
-    <p style="color:var(--muted); font-size:0.85rem; margin-bottom:2rem;">A complete breakdown — from raw data to real-time prediction.</p>
-
-    <!-- Problem -->
-    <div style="background:rgba(255,92,92,0.06); border:1px solid rgba(255,92,92,0.2); border-radius:16px; padding:1.5rem; margin-bottom:1.5rem;">
-      <div style="font-weight:700; font-size:1rem; color:#ff8080; margin-bottom:0.5rem;">🎯 Problem</div>
-      <div style="color:#ccc; font-size:0.9rem; line-height:1.7;">Educational institutions lose students to dropout every year — but they find out too late. This project predicts <b style="color:#f0f0f0;">early</b> which students are at risk of dropping out, so counselors can intervene before it's too late.</div>
-    </div>
-
-    <!-- Dataset -->
-    <div style="background:rgba(79,209,255,0.06); border:1px solid rgba(79,209,255,0.2); border-radius:16px; padding:1.5rem; margin-bottom:1.5rem;">
-      <div style="font-weight:700; font-size:1rem; color:#4fd1ff; margin-bottom:0.8rem;">📦 Dataset — 4424 Students, 35 Features</div>
-      <div style="color:#ccc; font-size:0.85rem; margin-bottom:0.8rem;">Key features used for prediction:</div>
-      <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
-        <span style="background:rgba(79,209,255,0.1); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:100px;">Age at Enrollment</span>
-        <span style="background:rgba(79,209,255,0.1); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:100px;">Gender</span>
-        <span style="background:rgba(79,209,255,0.1); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:100px;">Scholarship Holder</span>
-        <span style="background:rgba(79,209,255,0.1); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:100px;">Tuition Fees Up to Date</span>
-        <span style="background:rgba(79,209,255,0.1); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:100px;">Debtor</span>
-        <span style="background:rgba(79,209,255,0.1); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:100px;">1st Sem Subjects Approved</span>
-        <span style="background:rgba(79,209,255,0.1); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:100px;">1st Sem Grade</span>
-        <span style="background:rgba(79,209,255,0.1); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:100px;">2nd Sem Subjects Approved</span>
-        <span style="background:rgba(79,209,255,0.1); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:100px;">2nd Sem Grade</span>
-        <span style="background:rgba(79,209,255,0.1); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:100px;">Unemployment Rate</span>
-      </div>
-    </div>
-
-    <!-- How it works -->
-    <div style="display:flex; flex-direction:column; gap:1rem; margin-bottom:1.5rem;">
-      <div style="display:flex; gap:1rem; align-items:flex-start; padding:1.2rem; background:rgba(255,255,255,0.03); border-radius:14px;">
-        <div style="min-width:32px; height:32px; background:rgba(200,241,53,0.15); border:1px solid rgba(200,241,53,0.3); border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:'Syne',sans-serif; font-weight:800; font-size:0.75rem; color:#c8f135;">1</div>
-        <div>
-          <div style="font-weight:600; font-size:0.95rem; margin-bottom:0.4rem;">Exploratory Data Analysis (EDA)</div>
-          <div style="color:var(--muted); font-size:0.85rem; line-height:1.7;">Analyzed patterns across 4424 students — identified that students with low 2nd semester grades, unpaid tuition fees, and fewer approved subjects are at highest dropout risk.</div>
-        </div>
-      </div>
-      <div style="display:flex; gap:1rem; align-items:flex-start; padding:1.2rem; background:rgba(255,255,255,0.03); border-radius:14px;">
-        <div style="min-width:32px; height:32px; background:rgba(79,209,255,0.15); border:1px solid rgba(79,209,255,0.3); border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:'Syne',sans-serif; font-weight:800; font-size:0.75rem; color:#4fd1ff;">2</div>
-        <div>
-          <div style="font-weight:600; font-size:0.95rem; margin-bottom:0.4rem;">Data Preprocessing</div>
-          <div style="color:var(--muted); font-size:0.85rem; line-height:1.7;">Handled missing values, encoded categorical variables, applied <b style="color:#f0f0f0;">StandardScaler</b> for feature scaling, and performed train-test splitting for model readiness.</div>
-        </div>
-      </div>
-      <div style="display:flex; gap:1rem; align-items:flex-start; padding:1.2rem; background:rgba(255,255,255,0.03); border-radius:14px;">
-        <div style="min-width:32px; height:32px; background:rgba(162,89,255,0.15); border:1px solid rgba(162,89,255,0.3); border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:'Syne',sans-serif; font-weight:800; font-size:0.75rem; color:#a259ff;">3</div>
-        <div>
-          <div style="font-weight:600; font-size:0.95rem; margin-bottom:0.4rem;">XGBoost Model Training</div>
-          <div style="color:var(--muted); font-size:0.85rem; line-height:1.7;"><b style="color:#f0f0f0;">XGBoost Classifier</b> was trained on 80% of the data (3539 students) and tested on 20% (885 students). Hyperparameter tuning was performed to optimize accuracy to <b style="color:#f0f0f0;">77.4%</b>.</div>
-        </div>
-      </div>
-      <div style="display:flex; gap:1rem; align-items:flex-start; padding:1.2rem; background:rgba(255,255,255,0.03); border-radius:14px;">
-        <div style="min-width:32px; height:32px; background:rgba(255,92,92,0.15); border:1px solid rgba(255,92,92,0.3); border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:'Syne',sans-serif; font-weight:800; font-size:0.75rem; color:#ff5c5c;">4</div>
-        <div>
-          <div style="font-weight:600; font-size:0.95rem; margin-bottom:0.4rem;">Feature Importance Analysis</div>
-          <div style="color:var(--muted); font-size:0.85rem; line-height:1.7;">Top 3 dropout predictors identified: <b style="color:#f0f0f0;">2nd Semester Approved Subjects</b>, <b style="color:#f0f0f0;">Tuition Fees Up to Date</b>, and <b style="color:#f0f0f0;">1st Semester Grade</b>.</div>
-        </div>
-      </div>
-      <div style="display:flex; gap:1rem; align-items:flex-start; padding:1.2rem; background:rgba(255,255,255,0.03); border-radius:14px;">
-        <div style="min-width:32px; height:32px; background:rgba(200,241,53,0.15); border:1px solid rgba(200,241,53,0.3); border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:'Syne',sans-serif; font-weight:800; font-size:0.75rem; color:#c8f135;">5</div>
-        <div>
-          <div style="font-weight:600; font-size:0.95rem; margin-bottom:0.4rem;">Streamlit Web App</div>
-          <div style="color:var(--muted); font-size:0.85rem; line-height:1.7; margin-bottom:0.8rem;">Deployed a live web application where counselors can enter student details and instantly get predictions with probability breakdown and recommended actions.</div>
-          <div style="display:flex; gap:0.7rem; flex-wrap:wrap;">
-            <span style="background:rgba(255,92,92,0.1); border:1px solid rgba(255,92,92,0.3); color:#ff8080; font-size:0.8rem; font-weight:600; padding:0.4rem 1rem; border-radius:100px;">⚠️ Dropout Risk</span>
-            <span style="background:rgba(255,165,0,0.1); border:1px solid rgba(255,165,0,0.3); color:#ffa500; font-size:0.8rem; font-weight:600; padding:0.4rem 1rem; border-radius:100px;">⏳ Enrolled</span>
-            <span style="background:rgba(200,241,53,0.1); border:1px solid rgba(200,241,53,0.3); color:#c8f135; font-size:0.8rem; font-weight:600; padding:0.4rem 1rem; border-radius:100px;">✅ Graduate</span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Tools Used -->
-    <div style="background:rgba(200,241,53,0.06); border:1px solid rgba(200,241,53,0.2); border-radius:16px; padding:1.5rem; margin-bottom:1.5rem;">
-      <div style="font-weight:700; font-size:1rem; color:#c8f135; margin-bottom:0.8rem;">🛠️ Tools & Technologies Used</div>
-      <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
-        <span style="background:rgba(200,241,53,0.1); border:1px solid rgba(200,241,53,0.2); color:#c8f135; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">Python</span>
-        <span style="background:rgba(162,89,255,0.15); border:1px solid rgba(162,89,255,0.2); color:#c4a0ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">Pandas</span>
-        <span style="background:rgba(162,89,255,0.15); border:1px solid rgba(162,89,255,0.2); color:#c4a0ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">NumPy</span>
-        <span style="background:rgba(79,209,255,0.15); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">Scikit-learn</span>
-        <span style="background:rgba(79,209,255,0.15); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">XGBoost</span>
-        <span style="background:rgba(200,241,53,0.1); border:1px solid rgba(200,241,53,0.2); color:#c8f135; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">Streamlit</span>
-        <span style="background:rgba(162,89,255,0.15); border:1px solid rgba(162,89,255,0.2); color:#c4a0ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">Matplotlib</span>
-        <span style="background:rgba(79,209,255,0.15); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">Seaborn</span>
-        <span style="background:rgba(200,241,53,0.1); border:1px solid rgba(200,241,53,0.2); color:#c8f135; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">Google Colab</span>
-        <span style="background:rgba(162,89,255,0.15); border:1px solid rgba(162,89,255,0.2); color:#c4a0ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">StandardScaler</span>
-        <span style="background:rgba(79,209,255,0.15); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">Feature Engineering</span>
-        <span style="background:rgba(200,241,53,0.1); border:1px solid rgba(200,241,53,0.2); color:#c8f135; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">EDA</span>
-        <span style="background:rgba(162,89,255,0.15); border:1px solid rgba(162,89,255,0.2); color:#c4a0ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">Streamlit Cloud</span>
-        <span style="background:rgba(79,209,255,0.15); border:1px solid rgba(79,209,255,0.2); color:#7de8ff; font-size:0.75rem; padding:0.3rem 0.75rem; border-radius:8px; font-weight:500;">Git & GitHub</span>
-      </div>
-    </div>
-
-    <!-- Result -->
-    <div style="background:rgba(200,241,53,0.06); border:1px solid rgba(200,241,53,0.2); border-radius:16px; padding:1.5rem; display:flex; align-items:center; gap:2rem; flex-wrap:wrap;">
-      <div>
-        <div style="font-family:'Syne',sans-serif; font-size:3rem; font-weight:800; color:#c8f135; line-height:1;">77.4%</div>
-        <div style="color:var(--muted); font-size:0.8rem; margin-top:0.2rem;">Classification Accuracy</div>
-      </div>
-      <div style="color:#ccc; font-size:0.875rem; line-height:1.7; max-width:480px;">XGBoost Classifier achieved <b style="color:#f0f0f0;">77.4% accuracy</b> on 885 test students. Top dropout predictors: <b style="color:#f0f0f0;">2nd Sem Approved Subjects</b>, <b style="color:#f0f0f0;">Tuition Fees</b>, and <b style="color:#f0f0f0;">1st Sem Grade</b>.</div>
-    </div>
-  </div>
-
-
+<div class="section-label"><span>Selected work · applications &amp; research</span></div>
+<h2 class="section-title">Projects</h2>
+<p class="section-intro">Deployed applications, machine learning research and ongoing development.</p>
+<article class="project-card"><div class="project-visual"><div class="project-icon-big" aria-hidden="true">📝</div></div><div class="project-info"><span class="project-badge">Full Stack · Cloud · Deployed</span><h3>Django Survey Management System</h3><p>A full-stack survey application with validated feedback forms, user authentication, staff-only results access, response counts and average rating analytics. Integrated Neon PostgreSQL and deployed the application on Render.</p><div class="tech-stack"><span class="tech-tag green">Python</span>
+<span class="tech-tag blue">Django</span>
+<span class="tech-tag purple">PostgreSQL</span>
+<span class="tech-tag green">Neon</span>
+<span class="tech-tag blue">Bootstrap</span>
+<span class="tech-tag purple">Render</span>
+<span class="tech-tag green">Gunicorn</span>
+<span class="tech-tag blue">WhiteNoise</span></div><div class="project-links"><a href="https://django-survey-project.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live Demo ↗</a><a href="https://github.com/RupalagudiHaneef/Django-survey-project" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Source Code ↗</a></div><p class="project-note">Free hosting may take a moment to wake up. The results dashboard requires authorized access.</p></div></article>
+<article class="project-card"><div class="project-visual"><div class="project-icon-big" aria-hidden="true">🎓</div></div><div class="project-info"><span class="project-badge">Machine Learning · Education</span><h3>Student Dropout Risk Predictor</h3><p>An end-to-end machine learning web application estimating whether students may drop out, remain enrolled or graduate. The XGBoost model uses 4,424 student records and 35 input features. Predictions are decision-support signals, not final judgments.</p><div class="project-stat"><span class="num">77.4%</span><span class="label">Reported model accuracy</span></div><div class="tech-stack"><span class="tech-tag green">Python</span>
+<span class="tech-tag blue">XGBoost</span>
+<span class="tech-tag purple">Scikit-learn</span>
+<span class="tech-tag green">Pandas</span>
+<span class="tech-tag blue">Streamlit</span></div><div class="project-links"><a href="https://student-dropout-predictor-zrxsfxmbifcja6thbbf5dg.streamlit.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live Demo ↗</a><a href="https://github.com/RupalagudiHaneef/student-dropout-predictor" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Source Code ↗</a></div></div></article>
+<article class="project-card"><div class="project-visual"><div class="project-icon-big" aria-hidden="true">😴</div></div><div class="project-info"><span class="project-badge">Machine Learning · IEEE Research</span><h3>Sleep Disorder Classification using Ensemble ML</h3><p>Co-authored research on sleep disorder classification using ensemble learning, including stacking and voting classifiers. Explored preprocessing, feature analysis and model evaluation on sleep and lifestyle data.</p><div class="project-stat"><span class="num">92%</span><span class="label">Reported research accuracy</span></div><div class="tech-stack"><span class="tech-tag green">Python</span>
+<span class="tech-tag blue">Scikit-learn</span>
+<span class="tech-tag purple">Random Forest</span>
+<span class="tech-tag green">SVC</span>
+<span class="tech-tag blue">XGBoost</span>
+<span class="tech-tag purple">Ensemble Learning</span></div><div class="project-links"><a href="https://ieeexplore.ieee.org/document/10864175" target="_blank" rel="noopener noreferrer" class="btn btn-primary">IEEE Publication ↗</a><a href="https://github.com/RupalagudiHaneef/sleep-disorder-analysis" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Project Documentation ↗</a></div><p class="project-note">Research result; the public repository currently contains documentation rather than runnable notebooks. Not a clinical diagnostic tool.</p></div></article>
+<article class="project-card"><div class="project-visual"><div class="project-icon-big" aria-hidden="true">🌍</div></div><div class="project-info"><span class="project-badge">Professional Project · In Development</span><h3>Travel Booking Platform</h3><p>Working on the design of a full-stack booking platform at Easy Doozy, covering customer and administrator workflows, package management, authentication, database design and REST API architecture.</p><div class="tech-stack"><span class="tech-tag green">Python</span>
+<span class="tech-tag blue">FastAPI (planned stack)</span>
+<span class="tech-tag purple">React / Next.js (planned stack)</span>
+<span class="tech-tag green">PostgreSQL</span></div><p class="project-note">Ongoing company project. Source code and internal project name are private.</p></div></article>
+<article class="project-card"><div class="project-visual"><div class="project-icon-big" aria-hidden="true">🧠</div></div><div class="project-info"><span class="project-badge">Generative AI · Prototype</span><h3>AI Meeting Assistant</h3><p>Exploring LLM-powered meeting transcript summarization, key decisions and action-item extraction. The next phase focuses on API integration and a deployable full-stack application.</p><div class="tech-stack"><span class="tech-tag green">Python</span>
+<span class="tech-tag blue">Generative AI</span>
+<span class="tech-tag purple">LLM APIs</span>
+<span class="tech-tag green">Prompt Engineering</span></div><p class="project-note">Prototype / work in progress; no public deployment yet.</p></div></article>
 </section>
 
 <section id="experience">
-  <div class="section-label"><span>Where I've worked</span></div>
-  <h2 class="section-title">Experience</h2>
-  <div class="exp-card">
-    <div class="exp-header">
-      <div>
-        <div class="exp-title">Associate Software Engineer — Python & DA Trainer</div>
-        <div class="exp-company">Test Yantra · Bengaluru, India</div>
-      </div>
-      <span class="exp-date">08/2025 – 03/2026</span>
-    </div>
-    <ul class="exp-points">
-      <li>Implemented ML algorithms including Linear Regression, Decision Trees, Random Forest, SVC, and XGBoost for classification and regression tasks.</li>
-      <li>Developed Python-based scripts and utilities applying Core Python, OOP, File Handling, Exception Handling, Pandas, and NumPy concepts.</li>
-      <li>Executed end-to-end data preprocessing pipelines including missing value treatment, categorical encoding, feature scaling, and train-test splitting.</li>
-      <li>Developed Machine Learning models using Scikit-learn and XGBoost, including model training, hyperparameter tuning, and performance evaluation.</li>
-      <li>Explored Generative AI fundamentals including prompt engineering techniques and LLM integration in software workflows.</li>
-      <li>Applied transformer architecture concepts, tokenization methods, and evaluated GPT-based and other LLM outputs for project use cases.</li>
-    </ul>
-  </div>
+<div class="section-label"><span>Professional journey</span></div><h2 class="section-title">Experience</h2>
+<article class="exp-card"><div class="exp-header"><div><h3 class="exp-title">Python Full Stack &amp; AI Developer</h3><div class="exp-company">Easy Doozy · Full-time</div></div><span class="exp-date">Aug 2026 – Present</span></div><ul class="exp-points"><li>Working on Python full-stack development and AI-related solutions.</li><li>Designing customer and administrative workflows for a travel booking application.</li><li>Working on application architecture, database integration, authentication and API planning.</li></ul></article>
+<article class="exp-card"><div class="exp-header"><div><h3 class="exp-title">AI/LLM Analyst</h3><div class="exp-company">Innodata</div></div><span class="exp-date">Apr 2026 – Jul 2026</span></div><ul class="exp-points"><li>Evaluated LLM-generated responses for accuracy, relevance and quality.</li><li>Worked on prompt engineering, response analysis and data validation.</li><li>Identified contextual errors and inconsistencies in AI-generated content.</li></ul></article>
+<article class="exp-card"><div class="exp-header"><div><h3 class="exp-title">Associate Software Engineer</h3><div class="exp-company">Test Yantra</div></div><span class="exp-date">Aug 2025 – Mar 2026</span></div><ul class="exp-points"><li>Developed Python scripts and utilities using OOP, file handling and exception handling.</li><li>Worked with Pandas, NumPy, Scikit-learn and machine learning workflows.</li><li>Applied data preprocessing, model evaluation and debugging techniques.</li></ul></article>
+<article class="exp-card"><div class="exp-header"><div><h3 class="exp-title">Associate Software Engineer – Python (Intern)</h3><div class="exp-company">QSpiders</div></div><span class="exp-date">May 2025 – Aug 2025</span></div><ul class="exp-points"><li>Built practical Python programming skills through hands-on exercises.</li><li>Worked with object-oriented programming, SQL and problem solving.</li></ul></article>
 </section>
 
 <section id="research">
@@ -582,35 +305,25 @@
     <div class="research-info">
       <span class="research-badge">IEEE Xplore · Published</span>
       <h3>Sleep Disorder Classification using Ensemble Machine Learning Models</h3>
-      <p>Peer-reviewed research applying Stacking and Voting Classifiers (Random Forest, SVC, XGBoost) on real-world health data — achieving 92% accuracy.</p>
-      <a href="https://ieeexplore.ieee.org/document/10864175" target="_blank" class="research-link">View on IEEE Xplore →</a>
+      <p>Published research applying stacking and voting classifiers to sleep-health data, with a reported classification accuracy of 92%.</p>
+      <a href="https://ieeexplore.ieee.org/document/10864175" target="_blank" rel="noopener noreferrer" class="research-link">View on IEEE Xplore →</a>
     </div>
     <div class="research-stat-big">
       <div class="big-num">92%</div>
-      <div class="big-label">Classification Accuracy</div>
+      <div class="big-label">Reported Research Accuracy</div>
     </div>
   </div>
 </section>
 
-<section id="contact">
-  <div class="contact-inner">
-    <div class="section-label" style="justify-content:center"><span>Let's connect</span></div>
-    <h2 class="section-title">Get In Touch</h2>
-    <p>I'm actively looking for Python Developer and Data Analyst roles. Feel free to reach out!</p>
-    <div class="contact-links">
-      <a href="/cdn-cgi/l/email-protection#c4aca5aaa1a1a2b6b1b4a5a8a5a3b1a0ad84a3a9a5ada8eaa7aba9" class="contact-item">✉️ <span class="__cf_email__" data-cfemail="ee868f808b8b889c9b9e8f828f899b8a87ae89838f8782c08d8183">[email&#160;protected]</span></a>
-      <a href="tel:+919440934416" class="contact-item">📞 +91 9440934416</a>
-      <a href="https://linkedin.com/in/haneef-rupalagudi-573b2b262" target="_blank" class="contact-item">💼 LinkedIn</a>
-    </div>
-    <a href="/cdn-cgi/l/email-protection#2a424b444f4f4c585f5a4b464b4d5f4e436a4d474b434604494547" class="btn btn-primary" style="font-size:1rem; padding:1rem 2.5rem;">Hire Me →</a>
-  </div>
-</section>
+<section id="contact"><div class="contact-inner"><div class="section-label" style="justify-content:center"><span>Let's connect</span></div><h2 class="section-title">Get In Touch</h2><p>Let's connect about Python development, full-stack applications, applied AI and software engineering.</p><div class="contact-links">
+<a href="mailto:haneefrupalagudi@gmail.com" class="contact-item">✉️ Email</a>
+<a href="https://www.linkedin.com/in/haneef-rupalagudi-573b2b262/" target="_blank" rel="noopener noreferrer" class="contact-item">LinkedIn ↗</a>
+<a href="https://github.com/RupalagudiHaneef" target="_blank" rel="noopener noreferrer" class="contact-item">GitHub ↗</a>
+<a href="https://leetcode.com/u/haneefrupalagudi/" target="_blank" rel="noopener noreferrer" class="contact-item">LeetCode ↗</a>
+</div><a href="mailto:haneefrupalagudi@gmail.com" class="btn btn-primary">Contact Me ↗</a></div></section>
 
 <footer>
   <p>Designed & Built by Haneef Rupalagudi · 2026</p>
 </footer>
-
-<script>
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) { entry.target.style.opacity = '1'; entry.target.style.transfor
+</body>
+</html>
